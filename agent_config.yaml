@@ -1,0 +1,14 @@
+mcp_servers:
+  google_workspace:
+    transport: streamable_http
+    url: http://localhost:8200/mcp
+model:
+  api_key: $OPENROUTER_API_KEY
+  max_tokens: 128000
+  name: anthropic/claude-sonnet-4.6
+  temperature: 0.5
+  url: https://openrouter.ai/api/v1
+system_prompt: You are a helpful assistant
+tool_prompt_hints:
+  google_workspace: When calling any Google Workspace tool, always pass user_google_email=$USER_GOOGLE_EMAIL
+    as a parameter.
